@@ -1,0 +1,61 @@
+.home-wrapper{
+    margin:0;
+    padding:20px 150px;
+}
+.home-wrapper h1{
+    font-size: 50px;
+    font-family:"Roboto", sans-serif;
+    font-weight: 400;
+    text-align: center;
+}
+.home-wrapper p{
+    font-size: 20px;
+    font-family:"Roboto", sans-serif;
+}
+.row{
+    width: 100%;
+    display:flex;
+    flex-direction: row;
+    justify-content: space-between;
+    padding: auto;
+}
+.textMain{
+    width: 50%;
+    font-size: 20px;
+    display: flex;
+    flex-direction: column;
+   justify-content: center;
+    font-family:"Roboto", sans-serif;
+}
+.textMain h2{
+font-size: 40px;
+font-weight: 400;
+}
+.imgleft{
+     width: 50%;
+     
+}
+.row img{
+    width: 100%;
+    height:100%;
+}
+.imgleft img{
+        display: block;
+    margin-left: 0;
+    margin-right:auto;
+}
+.imgRight{
+     width: 50%;
+}
+.imgRight img{
+    display: block;
+    margin-left: auto;
+    margin-right:0;
+}
+
+.main{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    gap: 30px;
+}

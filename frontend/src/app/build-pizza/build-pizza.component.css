@@ -1,0 +1,69 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+  padding: 20px;
+}
+
+h2 {
+  font-size: 50px;
+}
+
+table {
+  width: 50%;
+  border-collapse: collapse;
+  background-color: rgb(168, 168, 168);
+  border: 1px solid black;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.25);
+}
+
+td {
+  padding: 10px;
+  border-bottom: 1px solid #616161;
+}
+
+tr:nth-child(even) {
+  background-color: #ffffff;
+}
+
+img {
+  width: 80px;
+  height: 80px;
+  object-fit: cover;
+}
+
+input {
+  width: 30px;
+  height: 30px;
+}
+
+button {
+  background: black;
+  border: 2px solid rgb(255, 176, 28);
+  color: rgb(255, 176, 28);
+  padding: 12px 30px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: rgb(255, 176, 28);
+  border-color: black;
+  color: black;
+}
+
+button:disabled {
+  text-decoration: line-through;
+}
+
+.msg{
+  font-size: 30px;
+  background-color: yellow;
+
+}

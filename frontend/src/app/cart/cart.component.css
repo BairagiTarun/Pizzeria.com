@@ -1,0 +1,230 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.container {
+  width: 100vw;
+  min-height: 100vh;
+  padding: 20px 60px;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-evenly;
+  align-items: flex-start;
+}
+
+h2 {
+  font-size: 50px;
+  text-align: center;
+}
+
+.left {
+  display: flex;
+  flex-direction: column;
+  background-color: white;
+  border: 2px solid black;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+}
+
+.left h2 {
+  background-color: rgb(212, 203, 203);
+  padding: 10px;
+  border-bottom: 1px solid rgb(90, 90, 90);
+}
+
+tr {
+  width: 100%;
+}
+
+.cart-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px;
+  background-color: white;
+  border-bottom: 1px solid rgb(68, 68, 68);
+}
+
+.cart-item img {
+  width: 100px;
+  height: 90px;
+  object-fit: cover;
+}
+
+.cart-item h4 {
+  white-space: normal;
+  word-break: break-word;
+}
+
+.type {
+  width: 34px;
+  height: 34px;
+}
+
+.veg {
+  background: url("../../assets/Veg.svg") center/cover no-repeat;
+}
+
+.non_veg {
+  background: url("../../assets/Nonveg.svg") center/cover no-repeat;
+}
+
+.quantity {
+  display: flex;
+  align-items: center;
+  border: 2px solid rgb(124, 124, 124);
+  border-radius: 7px;
+  background-color: antiquewhite;
+}
+
+.quantity h4 {
+  padding: 10px 12px;
+}
+
+.btn-common {
+  padding: 10px 22px;
+  font-size: 16px;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+  color: #fff;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.btn-common:hover {
+  transform: scale(1.05);
+}
+
+.btn-grey {
+  background-color: rgb(117, 117, 117);
+}
+
+.btn-grey:hover {
+  background-color: rgb(90, 90, 90);
+}
+
+.btn-green {
+  background-color: rgb(255, 176, 28);
+  color: #000;
+}
+
+.btn-green:hover {
+  background-color: #000;
+  color: rgb(255, 176, 28);
+}
+
+.btn-red {
+  background-color: red;
+  color: #000;
+}
+
+.btn-red:hover {
+  background-color: #000;
+  color: red;
+}
+
+.btn-pink {
+  background-color: #f082ac;
+}
+
+.btn-pink:hover {
+  background-color: #e25c92;
+}
+
+.btn-circle {
+  width: 35px;
+  height: 35px;
+  border-radius: 50%;
+  border: 2px solid red;
+  background-color: white;
+  cursor: pointer;
+  box-shadow: 0 0 7px #333;
+  position: relative;
+}
+
+.btn-circle svg {
+  color: red;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+.right {
+  width: 500px;
+  display: flex;
+  flex-direction: column;
+  border: 2px solid black;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+}
+
+.right > * {
+  padding: 10px;
+  border-bottom: 1px solid #444;
+}
+
+.right h1 {
+  font-weight: lighter;
+  background-color: #aaaaaa;
+}
+
+#total,
+#totalprice {
+  text-align: right;
+  padding: 10px;
+}
+
+#totalprice {
+  font-size: 30px;
+}
+
+.button-div {
+  display: flex;
+  justify-content: center;
+  gap: 50px;
+}
+
+.badge {
+  background-color: goldenrod;
+  color: white;
+  padding: 2px 4px;
+  border-radius: 2px;
+}
+
+.ingredients-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.ingredients-table th,
+.ingredients-table td {
+  padding: 10px;
+  border-bottom: 1px solid #444;
+}
+
+.ingredients-table th {
+  background-color: #f0f0f0;
+}
+
+.empty,
+.orderPlaced {
+  max-width: 80%;
+  margin: 80px auto;
+  padding: 40px 30px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  border-radius: 12px;
+}
+
+.empty {
+  background: #fff5f5;
+  border: 2px dashed #f56565;
+}
+
+.orderPlaced {
+  background: #e6fffa;
+  border: 2px solid #38b2ac;
+}

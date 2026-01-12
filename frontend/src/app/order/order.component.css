@@ -1,0 +1,102 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.container {
+  padding: 20px 150px;
+}
+
+.container h2 {
+  text-align: center;
+  font-size: 50px;
+  margin-bottom: 20px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 30px;
+  padding: 20px;
+}
+
+.card {
+  width: 100%;
+  min-height: 300px;
+  min-width: 0;
+
+  display: grid;
+  grid-template-columns: 1fr 2fr 1.5fr;
+  gap: 10px;
+
+  padding: 25px;
+  border: 1px solid black;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.25);
+}
+
+.col_1 {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  font-size: 22px;
+  font-weight: bold;
+  gap: 15px;
+}
+
+.type {
+  width: 40px;
+  height: 40px;
+  border: 1px solid black;
+}
+
+.veg {
+  background: url("../../assets/Veg.svg") center/cover no-repeat;
+}
+
+.non_veg {
+  background: url("../../assets/Nonveg.svg") center/cover no-repeat;
+}
+
+.col_2 {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  text-align: justify;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.col_3 {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+
+.cardImg {
+  width: 100%;
+  max-width: 260px;
+  height: 180px;
+  object-fit: cover;
+  border: 1px solid black;
+}
+
+.btn {
+  background-color: rgb(255, 176, 28);
+  color: black;
+  padding: 10px 14px;
+  font-size: 16px;
+  font-weight: 600;
+  border-radius: 4px;
+  cursor: pointer;
+  border: none;
+}
+
+.btn:hover {
+  background-color: black;
+  color: rgb(255, 176, 28);
+}

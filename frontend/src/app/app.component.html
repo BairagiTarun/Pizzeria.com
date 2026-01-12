@@ -1,0 +1,20 @@
+<div class="nav-bar">
+  <div class="left-nav">
+      <h1 class="siteName" routerLink="/">Pizzeria</h1>
+      <img class="logo" src="https://angular-pizzaapp.vercel.app/assets/PizzeriaLogo.png" alt="pizzaLogo">
+      <a routerLink="/order">Order Pizza</a>
+      <a routerLink="/build">Build Ur Pizza</a>
+  </div>
+<div class="right-nav">
+  <button routerLink="/cart">
+    Shopping Cart
+    <i class="fa-solid fa-cart-shopping"></i>
+    <span>{{ order.length }}</span>
+  </button>
+</div>
+
+</div>
+<router-outlet></router-outlet>
+<footer>
+  © 2026 Pizzeria.com
+</footer>

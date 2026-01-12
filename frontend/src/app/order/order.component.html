@@ -1,0 +1,29 @@
+<div class="container">
+  <h2>Select Your Pizza</h2>
+  <div class="grid"  >
+      <div class="card" *ngFor="let p of pizzas">
+
+        <div class="col_1">
+                    <h2>{{p.name | titlecase}}</h2>
+                    <div class="type" *ngIf="'{{p.type}}'" [ngClass]="{veg:p.type==='veg',non_veg:p.type==='nonveg'}"></div>
+                <p>{{p.price | currency:'INR'}}</p>
+        </div>
+        <div class="col_2">
+            <p>{{p.description}}</p>
+            <br>
+          <div>  <b>Ingredients :</b>
+            <span *ngFor="let ind=index let i of p.ingredients">{{i.iname}} <span *ngIf="ind<p.ingredients.length-1">,</span>
+        </span></div>
+        <br>
+        <div>
+           <b>Toppings : </b> <span *ngFor="let ind=index let i of p.topping">{{i.tname}} <span *ngIf="ind<p.topping.length-1">,</span>
+            </span></div>
+        </div>
+        <div class="col_3">
+            <img [src]="p.image" class="cardImg" alt="{{p.name}}">
+            <button class="btn" (click)="selectPizza(p)">
+                        Add to cart</button>       
+        </div>
+      </div>
+    </div>
+  </div>

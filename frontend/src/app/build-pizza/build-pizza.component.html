@@ -1,0 +1,18 @@
+<div class="container" *ngIf="ingredients.length > 0">
+  <h2>Choose Toppings</h2>
+  <p class="msg" [hidden]="!isPizzaSelected()">No pizza pick please pick pizza for toppings</p>
+  <table>
+    <tr *ngFor="let i of ingredients ">
+      <td><img [src]="i.image" alt="{{i.tname}}"></td>
+      <td>{{ i.tname }}</td>
+      <td>{{ i.price | currency:'INR' }}</td>
+      <td>
+        <input type="checkbox" (change)="toggle(i, $event)" [disabled]='isPizzaSelected()'>
+      </td>
+    </tr>
+  </table>
+
+  <h3>Total: {{ total | currency:'INR' }}</h3>
+
+  <button routerLink="/cart" (click)="buildPizza()" [disabled]="isChecked()">Build Pizza</button>
+</div>
